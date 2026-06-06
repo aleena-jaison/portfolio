@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+
+  --color-background: #1c1917;
+  --color-foreground: #ffffff;
+  --color-terracotta: #c1673a;
+  --color-teal: #0f6e56;
+  --color-muted: #8c8580;
+  --color-border: #2e2a27;
+  --color-surface: #252220;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background font-sans text-base font-normal leading-[1.75] text-muted antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-serif font-normal text-foreground;
+  }
+
+  a,
+  button {
+    @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta;
+  }
+}
