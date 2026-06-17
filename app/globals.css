@@ -4,13 +4,13 @@
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
 
-  --color-background: #1c1917;
+  --color-background: #000000;
   --color-foreground: #ffffff;
   --color-terracotta: #c1673a;
   --color-teal: #0f6e56;
   --color-muted: #8c8580;
   --color-border: #2e2a27;
-  --color-surface: #252220;
+  --color-surface: #000000;
 }
 
 @layer base {
